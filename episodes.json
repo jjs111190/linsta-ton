@@ -35,10 +35,17 @@
     {
       "ep": 1,
       "title": "셔터 너머의 숨소리",
-      "release": "2026-12-05T14:00:00+09:00",
+      "release": "2026-12-04T19:00:00+09:00",
       "quote": "살아있으면 소리 내지 마.",
       "summary": "사태 3일째, 셔터가 내려진 편의점 창고. 밖의 비명에 숨을 죽이던 하연 앞에, 피 묻은 철제 파이프를 든 서진이 셔터를 뜯고 들어온다.",
-      "images": []
+      "images": [
+        "episodes/ep1/001.jpg",
+        "episodes/ep1/002.jpg",
+        "episodes/ep1/003.jpg",
+        "episodes/ep1/004.jpg",
+        "episodes/ep1/005.jpg",
+        "episodes/ep1/006.jpg"
+      ]
     },
     {
       "ep": 2,
