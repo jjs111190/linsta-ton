@@ -1,0 +1,97 @@
+{
+  "site": {
+    "name": "LINSTA TOON",
+    "tagline": "매일 오후 2시, 새로운 이야기가 도착합니다.",
+    "author": "linsta_toon",
+    "instagram": "https://www.instagram.com/linsta_toon/",
+    "updated": "2026-12-05"
+  },
+  "genres": [
+    {
+      "id": "all",
+      "label": "전체"
+    },
+    {
+      "id": "thriller",
+      "label": "스릴러"
+    },
+    {
+      "id": "romance",
+      "label": "로맨스"
+    },
+    {
+      "id": "fantasy",
+      "label": "판타지"
+    },
+    {
+      "id": "slice",
+      "label": "일상·코미디"
+    },
+    {
+      "id": "horror",
+      "label": "공포·미스터리"
+    }
+  ],
+  "series": [
+    {
+      "id": "last-warmth",
+      "title": "마지막 체온",
+      "titleEn": "LAST WARMTH",
+      "genres": [
+        "thriller",
+        "romance"
+      ],
+      "genreLabel": "스릴러 · 로맨스",
+      "status": "ongoing",
+      "statusLabel": "연재중",
+      "releaseNote": "1화 공개",
+      "schedule": "매일 오후 2시",
+      "scheduleTime": "14:00",
+      "totalEpisodes": 8,
+      "author": "linsta_toon",
+      "instagram": "https://www.instagram.com/linsta_toon/",
+      "cover": "assets/img/poster-last-warmth.jpg",
+      "banner": "assets/img/cover.jpg",
+      "ogImage": "assets/img/og.jpg",
+      "tagline": "살아있으면, 소리 내지 마.",
+      "logline": "셔터가 내려간 편의점 창고, 사흘째 숨을 죽인 여자와 피 묻은 파이프를 든 남자.",
+      "summary": [
+        "사태 3일째. 도시는 이미 조용해졌다. 편의점 야간 알바 하연은 셔터가 내려진 창고에서 물 한 통으로 버티고 있었고, 그날 밤 셔터가 뜯리며 남자 하나가 굴러 들어온다. 서진. 전직 구급대원.",
+        "살아남으려면 서로가 물리지 않았다는 것을 계속 확인해야 한다. 손목의 맥을 짚고, 어깨의 상처를 들여다보고, 좁은 계단 구석에서 서로의 숨소리를 견디는 동안 — 두 사람 사이의 거리는 조금씩 체온으로 바뀐다.",
+        "구조 헬기가 뜨지 않는 아침에도 서진은 말한다. “구조 헬기 소리가 안 들려도, 넌 내가 데리고 나갈게.” 그리고 여덟 번째 아침, 임시 격리 구역의 창가에서 두 사람은 마주 선다."
+      ],
+      "stats": [
+        {
+          "label": "Episodes",
+          "value": "8부작"
+        },
+        {
+          "label": "Schedule",
+          "value": "매일 오후 2시"
+        },
+        {
+          "label": "Format",
+          "value": "세로 스크롤 웹툰"
+        }
+      ],
+      "characters": [
+        {
+          "name": "서진",
+          "role": "전직 구급대원 · 25",
+          "image": "assets/img/seojin.jpg",
+          "desc": "사태가 시작되던 날, 구급차를 버리고 사람을 찾아 도시로 들어온 남자. 말수는 적고 손은 빠르다. 왼팔에 감긴 거친 붕대는 아직 풀지 않는다.",
+          "quote": "“살아있으면 소리 내지 마.”"
+        },
+        {
+          "name": "하연",
+          "role": "편의점 야간 알바 · 24",
+          "image": "assets/img/hayeon.jpg",
+          "desc": "야간 근무 중 셔터가 내려간 뒤, 창고에서 사흘을 버텼다. 무서워도 마지막까지 남아 사람을 기다리는 쪽. 손끝이 유난히 따뜻한 사람.",
+          "quote": "“당신 없으면 나도 못 나가.”"
+        }
+      ],
+      "updated": "2026-12-05",
+      "featured": true
+    }
+  ]
+}

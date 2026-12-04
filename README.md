@@ -1,30 +1,69 @@
-# 「마지막 체온」 — @linsta_toon 웹툰 사이트
+# LINSTA TOON — @linsta_toon 웹툰 플랫폼
 
-인스타툰 `@linsta_toon`의 8부작 「마지막 체온」을 네이버 웹툰처럼 읽는 세로 스크롤 사이트입니다.
-빌드 도구 없이 정적 파일만으로 동작하고, GitHub Pages에 그대로 올라갑니다.
+`@linsta_toon`의 웹툰을 네이버 웹툰처럼 장르별로 둘러보고 읽는 정적 사이트입니다.
+빌드 도구 없이 HTML/CSS/JS만으로 동작하고, GitHub Pages에 그대로 올라갑니다.
 
 - 사이트: https://jjs111190.github.io/linsta-ton/
-- 연재: 매일 오후 2시 (KST) · 8부작
-- 회차 데이터: `episodes.json` (여기만 고치면 사이트 전체가 바뀝니다)
+- 연재: 매일 오후 2시 (KST)
+- 작품 데이터: `data/catalog.json` · 회차 데이터: `data/episodes.json`
 
 ## 구조
 
 ```
-index.html           홈 (배너 · 시놉시스 · 등장인물 · 회차 목록)
-viewer.html          세로 스크롤 뷰어 (?ep=1 … ?ep=8)
-episodes.json        작품 정보 · 등장인물 · 회차(제목/공개시각/이미지 경로)
-assets/css/style.css 디자인
-assets/js/app.js     데이터 로드 · 공개 시간 계산
-assets/js/home.js    홈 렌더링
-assets/js/viewer.js  뷰어 렌더링
-assets/img/          커버 · 캐릭터 · OG 이미지
-episodes/epN/        회차별 컷 이미지 (001.jpg, 002.jpg …)
+index.html              홈 — 추천 배너 · 장르 탭(전체/스릴러/로맨스/판타지/일상·코미디/공포·미스터리) · 검색 · 작품 그리드
+series.html?id=…        작품 상세 — 표지 · 장르 · 시놉시스 · 등장인물 · 회차 목록 · 첫화/이어보기
+viewer.html             세로 스크롤 뷰어
+                        ?series=last-warmth&ep=1  (작품 지정)
+                        ?ep=1                     (기존 공유 링크 · 대표 작품 1화)
+data/catalog.json       장르 목록 + 작품 정보(표지·장르·상태·시놉시스·등장인물)
+data/episodes.json      작품별 회차(제목/공개시각/대사/줄거리/이미지 경로)
+assets/css/platform.css 홈·작품 상세 디자인 (라이트)
+assets/css/style.css    뷰어 디자인 (다크)
+assets/js/app.js        데이터 로드 · 공개 시각 계산 · 공통 유틸
+assets/js/home.js       홈 (장르 필터 · 검색 · 그리드)
+assets/js/series.js     작품 상세
+assets/js/viewer.js     뷰어
+assets/img/             표지 · 배너 · 캐릭터 · OG 이미지
+episodes/epN/           회차별 컷 이미지 (001.jpg, 002.jpg …)
 ```
+
+## 새 작품 추가하기
+
+1. 표지 이미지를 `assets/img/`에 넣습니다. (세로 4:5 권장, 600×750 이상)
+2. `data/catalog.json`의 `series` 배열에 항목을 추가합니다.
+
+```json
+{
+  "id": "new-series",
+  "title": "새 작품",
+  "titleEn": "NEW SERIES",
+  "genres": ["fantasy"],
+  "genreLabel": "판타지",
+  "status": "upcoming",
+  "statusLabel": "연재 예정",
+  "releaseNote": "연재 예정",
+  "schedule": "매일 오후 2시",
+  "totalEpisodes": 8,
+  "author": "linsta_toon",
+  "cover": "assets/img/poster-new-series.jpg",
+  "banner": "assets/img/cover-new-series.jpg",
+  "tagline": "한 줄 캐치프레이즈",
+  "logline": "카드에 보이는 한 줄 소개",
+  "summary": ["시놉시스 문단 1", "시놉시스 문단 2"],
+  "stats": [{ "label": "Episodes", "value": "8부작" }],
+  "characters": []
+}
+```
+
+- `genres`에는 `catalog.json`의 `genres` id(`thriller`, `romance`, `fantasy`, `slice`, `horror`)를 넣습니다.
+- 첫 공개 전에는 `status: "upcoming"`, `statusLabel: "연재 예정"`으로 두면 카드에 `연재 예정` 배지가 붙고,
+  뷰어는 가짜 컷 없이 “연재 준비 중” 안내를 보여 줍니다.
+- 등록된 작품이 없는 장르 탭은 “아직 등록된 작품이 없습니다” 빈 상태로 표시됩니다.
 
 ## 새 회차 올리기 (매일 1회)
 
 1. 컷 이미지를 `episodes/ep9/001.jpg`, `002.jpg` … 순서대로 넣습니다. (폭 800~1080px 권장)
-2. `episodes.json` 의 `episodes` 배열 끝에 항목을 추가합니다.
+2. `data/episodes.json`의 `series["작품 id"].episodes` 배열 끝에 항목을 추가합니다.
 
 ```json
 {
@@ -33,10 +72,7 @@ episodes/epN/        회차별 컷 이미지 (001.jpg, 002.jpg …)
   "release": "2026-12-13T14:00:00+09:00",
   "quote": "대표 대사 한 줄",
   "summary": "두세 문장 줄거리",
-  "images": [
-    "episodes/ep9/001.jpg",
-    "episodes/ep9/002.jpg"
-  ]
+  "images": ["episodes/ep9/001.jpg", "episodes/ep9/002.jpg"]
 }
 ```
 
@@ -50,9 +86,10 @@ python3 -m http.server 8000
 # http://localhost:8000/
 ```
 
-`episodes.json` 을 fetch 하므로 `file://` 로 열면 동작하지 않습니다.
+JSON을 fetch 하므로 `file://` 로 열면 동작하지 않습니다.
 
 ## 참고
 
 - 공개 판정은 브라우저에서 `release` 시각(KST)을 비교해 이루어집니다. 별도 서버가 없습니다.
-- 커버·캐릭터 일러스트는 `assets/img/` 에 있으며 OG 공유 이미지는 `assets/img/og.jpg` 입니다.
+- 작품 상세·뷰어의 이어보기는 브라우저 `localStorage`에 작품별로 기록됩니다.
+- 표지·캐릭터 일러스트는 `assets/img/` 에 있으며 OG 공유 이미지는 `assets/img/og.jpg` 입니다.

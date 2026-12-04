@@ -619,6 +619,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .epnav__btn--list svg{width:19px;height:19px;color:var(--cream-2)}
 .epnav__btn.is-off{opacity:.32;pointer-events:none}
 
+.epnav__info{
+  display:block;margin-top:14px;
+  text-align:center;font-size:12px;color:var(--muted);
+  border-bottom:1px solid transparent;padding-bottom:2px;
+  transition:color .2s,border-color .2s;
+}
+.epnav__info:hover{color:var(--cream);border-bottom-color:var(--line)}
+
 /* ------------------------------ 리빌 ---------------------------------- */
 
 .js .reveal{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}

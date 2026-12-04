@@ -4,158 +4,134 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>document.documentElement.classList.add('js');</script>
-<title>마지막 체온 — @linsta_toon</title>
-<meta name="description" content="좀비 아포칼립스 · 로맨스 스릴러 8부작. 편의점 창고에서 시작된 8일, 매일 오후 2시 한 편씩. 인스타툰 @linsta_toon의 세로 스크롤 웹툰.">
-<meta name="theme-color" content="#0b0d0a">
+<title>LINSTA TOON — 매일 오후 2시, 새로운 웹툰</title>
+<meta name="description" content="스릴러부터 로맨스, 판타지, 일상·코미디, 공포·미스터리까지. @linsta_toon의 웹툰을 한곳에서. 매일 오후 2시 새 회차가 열립니다.">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://jjs111190.github.io/linsta-ton/">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="마지막 체온">
-<meta property="og:title" content="마지막 체온 — 좀비 아포칼립스 로맨스 스릴러">
-<meta property="og:description" content="“살아있으면, 소리 내지 마.” 매일 오후 2시 · 8부작 · @linsta_toon">
+<meta property="og:site_name" content="LINSTA TOON">
+<meta property="og:title" content="LINSTA TOON — 매일 오후 2시, 새로운 웹툰">
+<meta property="og:description" content="스릴러 · 로맨스 · 판타지 · 일상·코미디 · 공포·미스터리. @linsta_toon의 웹툰 플랫폼.">
 <meta property="og:image" content="https://jjs111190.github.io/linsta-ton/assets/img/og.jpg">
 <meta property="og:url" content="https://jjs111190.github.io/linsta-ton/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="마지막 체온 — @linsta_toon">
-<meta name="twitter:description" content="“살아있으면, 소리 내지 마.” 매일 오후 2시 · 8부작">
+<meta name="twitter:title" content="LINSTA TOON — 매일 오후 2시, 새로운 웹툰">
+<meta name="twitter:description" content="스릴러 · 로맨스 · 판타지 · 일상·코미디 · 공포·미스터리. @linsta_toon">
 <meta name="twitter:image" content="https://jjs111190.github.io/linsta-ton/assets/img/og.jpg">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/platform.css">
 <script type="module" src="assets/js/home.js"></script>
 </head>
-<body class="page-home">
-<a class="skip" href="#episodes">회차 목록으로</a>
+<body class="page-platform page-home">
+<a class="skip" href="#works">작품 목록으로</a>
 
-<header class="topbar" id="topbar">
-  <a class="brand" href="./">
-    <span class="dot" aria-hidden="true"></span>
-    <span>마지막 체온</span>
-  </a>
-  <nav class="topnav" aria-label="작품 정보">
-    <a href="#about">시놉시스</a>
-    <a href="#characters">등장인물</a>
-    <a href="#episodes">에피소드</a>
-  </nav>
-  <div class="topbar__right">
-    <a class="icon-btn" href="https://www.instagram.com/linsta_toon/" target="_blank" rel="noopener" aria-label="인스타그램 @linsta_toon">
+<header class="ph" id="ph">
+  <div class="ph__inner">
+    <a class="ph__brand" href="./" aria-label="LINSTA TOON 홈">
+      <span class="ph__mark" aria-hidden="true"></span>
+      <span class="ph__name">LINSTA<span>TOON</span></span>
+    </a>
+    <form class="search" id="search-form" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+      <input id="q" type="search" name="q" placeholder="작품명 · 장르 검색" autocomplete="off" aria-label="작품 검색">
+      <button class="search__clear" id="q-clear" type="button" aria-label="검색어 지우기" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </form>
+    <a class="ph__insta" href="https://www.instagram.com/linsta_toon/" target="_blank" rel="noopener" aria-label="인스타그램 @linsta_toon">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/>
       </svg>
     </a>
-    <a class="pill-link" id="topbar-cta" href="viewer.html?ep=1">1화 보기</a>
   </div>
+  <nav class="genrebar" aria-label="장르 필터">
+    <div class="genrebar__inner" id="genre-tabs" role="tablist" aria-label="장르 선택"></div>
+  </nav>
 </header>
 
 <main id="main">
 
-  <!-- ── 히어로 ───────────────────────────────────────────── -->
-  <section class="hero">
-    <div class="hero__bg" aria-hidden="true"></div>
-    <div class="hero__inner">
-      <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>8부작 완결 · 매일 오후 2시</p>
-      <h1 class="hero__title">마지막<br>체온</h1>
-      <p class="hero__en">Last Warmth</p>
-      <p class="hero__tag">좀비 아포칼립스 · 로맨스 스릴러 · @linsta_toon</p>
-      <p class="hero__line">“살아있으면, 소리 내지 마.”</p>
-      <div class="hero__actions">
-        <a class="btn btn--primary" id="hero-cta" href="viewer.html?ep=1">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
-          <span id="hero-cta-label">1화 보기</span>
-        </a>
-        <a class="btn btn--ghost" href="#about">작품 소개</a>
+  <!-- ── 추천 배너 ──────────────────────────────────────────── -->
+  <section class="feature" id="feature" aria-label="추천 작품">
+    <div class="feature__card">
+      <div class="feature__media" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 720px)" srcset="assets/img/poster-last-warmth.jpg">
+          <img src="assets/img/cover.jpg" alt="">
+        </picture>
+        <span class="feature__shade"></span>
       </div>
-      <p class="hero__ticker" id="ticker" aria-live="off">
-        <span class="dot" aria-hidden="true"></span>
-        <span id="ticker-label">1화 공개까지</span>
-        <b id="ticker-time">--:--:--</b>
-      </p>
-    </div>
-    <span class="hero__scroll" aria-hidden="true">SCROLL</span>
-  </section>
-
-  <!-- ── 시놉시스 ─────────────────────────────────────────── -->
-  <section class="section" id="about">
-    <div class="section__inner reveal">
-      <div class="section__head">
-        <span class="section__idx">01</span>
-        <h2 class="section__title">시놉시스</h2>
-        <span class="section__hint">SYNOPSIS</span>
-      </div>
-      <p class="synopsis__lead">셔터가 내려간 편의점 창고, 사흘째 숨을 죽인 여자와<br>피 묻은 파이프를 든 남자가 같은 공간에 갇혔다.</p>
-      <div class="synopsis__body">
-        <p>사태 3일째. 도시는 이미 조용해졌다. 편의점 야간 알바 <b>하연</b>은 셔터가 내려진 창고에서 물 한 통으로 버티고 있었고, 그날 밤 셔터가 뜯리며 남자 하나가 굴러 들어온다. <b>서진</b>. 전직 구급대원.</p>
-        <p>살아남으려면 서로가 물리지 않았다는 것을 계속 확인해야 한다. 손목의 맥을 짚고, 어깨의 상처를 들여다보고, 좁은 계단 구석에서 서로의 숨소리를 견디는 동안 — 두 사람 사이의 거리는 조금씩 체온으로 바뀐다.</p>
-        <p>구조 헬기가 뜨지 않는 아침에도 서진은 말한다. <b>“구조 헬기 소리가 안 들려도, 넌 내가 데리고 나갈게.”</b> 그리고 여덟 번째 아침, 임시 격리 구역의 창가에서 두 사람은 마주 선다.</p>
-      </div>
-      <dl class="stats">
-        <div><dt>Episodes</dt><dd>8부작 완결</dd></div>
-        <div><dt>Schedule</dt><dd>매일 오후 2시</dd></div>
-        <div><dt>Format</dt><dd>세로 스크롤 웹툰</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <!-- ── 등장인물 ─────────────────────────────────────────── -->
-  <section class="section" id="characters">
-    <div class="section__inner reveal">
-      <div class="section__head">
-        <span class="section__idx">02</span>
-        <h2 class="section__title">등장인물</h2>
-        <span class="section__hint">CHARACTERS</span>
-      </div>
-      <div class="chars" id="characters-list">
-        <!-- episodes.json 의 characters 로 채워집니다 -->
+      <div class="feature__body">
+        <p class="feature__eyebrow">
+          <span class="pill pill--live">연재중</span>
+          <span class="feature__genres" id="feature-genres">스릴러 · 로맨스</span>
+        </p>
+        <h1 class="feature__title" id="feature-title">마지막 체온</h1>
+        <p class="feature__tagline" id="feature-tagline">“살아있으면, 소리 내지 마.”</p>
+        <p class="feature__meta" id="feature-meta">1화 공개 · 매일 오후 2시 · 8부작</p>
+        <div class="feature__actions">
+          <a class="btn btn--brand" id="feature-read" href="viewer.html?series=last-warmth&amp;ep=1">1화 보기</a>
+          <a class="btn btn--ghost" id="feature-info" href="series.html?id=last-warmth">작품 정보</a>
+        </div>
+        <p class="feature__ticker" id="feature-ticker" hidden>
+          <span class="dot" aria-hidden="true"></span>
+          <span id="feature-ticker-label">다음 화 공개까지</span>
+          <b id="feature-ticker-time">00:00:00</b>
+        </p>
       </div>
     </div>
   </section>
 
-  <!-- ── 에피소드 ─────────────────────────────────────────── -->
-  <section class="section" id="episodes">
-    <div class="section__inner reveal">
-      <div class="section__head">
-        <span class="section__idx">03</span>
-        <h2 class="section__title">에피소드</h2>
-        <span class="section__hint" id="episode-hint">1~8화 · 매일 오후 2시</span>
+  <!-- ── 작품 그리드 ────────────────────────────────────────── -->
+  <section class="shelf" id="works">
+    <div class="shelf__inner">
+      <div class="shelf__head">
+        <h2 class="shelf__title" id="shelf-title">전체 작품</h2>
+        <p class="shelf__count" id="shelf-count" aria-live="polite"></p>
       </div>
-      <div class="eplist" id="episode-list">
-        <!-- episodes.json 의 episodes 로 채워집니다 -->
+
+      <div class="grid" id="series-grid"></div>
+
+      <div class="empty" id="empty" hidden>
+        <span class="empty__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="7" y="9" width="14" height="30" rx="3"/><rect x="27" y="9" width="14" height="30" rx="3"/><path d="M21 13v22M27 13v22"/>
+          </svg>
+        </span>
+        <p class="empty__title" id="empty-title">아직 등록된 작품이 없습니다</p>
+        <p class="empty__desc" id="empty-desc">이 장르의 새 작품을 준비하고 있습니다. 다른 장르를 둘러보세요.</p>
+        <button class="btn btn--line btn--sm" id="empty-reset" type="button">전체 작품 보기</button>
       </div>
+
       <noscript>
-        <p class="notice"><b>회차 목록을 보려면 JavaScript를 켜 주세요.</b><br>1화는 <a href="viewer.html?ep=1">여기</a>에서 바로 볼 수 있습니다.</p>
+        <p class="note">작품 목록을 보려면 JavaScript를 켜 주세요. <a href="series.html?id=last-warmth">「마지막 체온」 작품 정보</a>는 바로 볼 수 있습니다.</p>
       </noscript>
-      <p class="notice" id="load-error" hidden>
-        <b>회차 정보를 불러오지 못했습니다.</b> 잠시 후 새로고침해 주세요. 계속 안 되면 <a href="https://www.instagram.com/linsta_toon/" target="_blank" rel="noopener">인스타그램 @linsta_toon</a>에서 확인할 수 있습니다.
-      </p>
-      <p class="notice">
-        매일 오후 2시에 한 편씩 열립니다. <b>1화 12월 5일</b>부터 <b>8화 12월 12일</b>까지, 8일간의 연재입니다.
-        회차를 누르면 세로 스크롤 뷰어로 이어집니다.
+      <p class="note note--error" id="load-error" hidden>
+        작품 정보를 불러오지 못했습니다. 잠시 후 새로고침해 주세요. 계속 안 되면 <a href="https://www.instagram.com/linsta_toon/" target="_blank" rel="noopener">인스타그램 @linsta_toon</a>에서 확인할 수 있습니다.
       </p>
     </div>
   </section>
 
 </main>
 
-<footer class="foot">
-  <div class="foot__inner">
-    <div>
-      <strong>마지막 체온</strong>
-      <div style="margin-top:6px">ⓒ 2026 <a href="https://www.instagram.com/linsta_toon/" target="_blank" rel="noopener">@linsta_toon</a> · All rights reserved.</div>
+<footer class="pf">
+  <div class="pf__inner">
+    <div class="pf__brand">
+      <span class="ph__name">LINSTA<span>TOON</span></span>
+      <p>매일 오후 2시, 새로운 이야기가 도착합니다.</p>
     </div>
-    <div style="display:flex;gap:16px;flex-wrap:wrap">
-      <a href="#about">시놉시스</a>
-      <a href="#episodes">에피소드</a>
+    <nav class="pf__links" aria-label="바로가기">
+      <a href="./">홈</a>
+      <a href="series.html?id=last-warmth">「마지막 체온」</a>
       <a href="https://www.instagram.com/linsta_toon/" target="_blank" rel="noopener">인스타그램</a>
-    </div>
+    </nav>
+    <p class="pf__copy">ⓒ 2026 <a href="https://www.instagram.com/linsta_toon/" target="_blank" rel="noopener">@linsta_toon</a> · All rights reserved.</p>
   </div>
 </footer>
-
-<script type="module">
-  // 데이터가 없을 때도 최소한의 회차 목록을 보여 주는 폴백
-  window.addEventListener('error', () => {});
-</script>
 </body>
 </html>
