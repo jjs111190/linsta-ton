@@ -16,7 +16,7 @@ let data = null;
   try {
     data = await loadSeries();
   } catch (err) {
-    console.error('[linsta-toon] 데이터 로드 실패', err);
+    console.error('[linsta-ton] 데이터 로드 실패', err);
     $('#load-error')?.removeAttribute('hidden');
     $('#episode-list')?.setAttribute('hidden', '');
     $('#ticker')?.setAttribute('hidden', '');

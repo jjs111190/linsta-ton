@@ -3,7 +3,7 @@
 인스타툰 `@linsta_toon`의 8부작 「마지막 체온」을 네이버 웹툰처럼 읽는 세로 스크롤 사이트입니다.
 빌드 도구 없이 정적 파일만으로 동작하고, GitHub Pages에 그대로 올라갑니다.
 
-- 사이트: https://jjs111190.github.io/linsta-toon/
+- 사이트: https://jjs111190.github.io/linsta-ton/
 - 연재: 매일 오후 2시 (KST) · 8부작
 - 회차 데이터: `episodes.json` (여기만 고치면 사이트 전체가 바뀝니다)
 
