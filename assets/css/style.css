@@ -575,6 +575,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 
 /* 실제 이미지 컷 */
+.cuts.is-strip{padding-top:54px;background:#070906}
 .strip{background:#0a0c08;line-height:0}
 .strip img{width:100%;height:auto;display:block}
 .strip__gap{height:0}
