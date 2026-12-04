@@ -103,9 +103,14 @@ function teaserHTML(series, ep, st){
 
     <section class="cut cut--quote">
       <div class="cut__inner">
+        <p class="cut__eyebrow"><span class="dot"></span>EP.${pad2(ep.ep)} · ${esc(ep.title)}</p>
         <p class="cut__quote">“${esc(ep.quote || '')}”</p>
         <div class="cut__rule" aria-hidden="true"></div>
       </div>
+    </section>
+
+    <section class="cut cut--band" aria-hidden="true">
+      <div class="cut__bg" style="background-image:url('${BG_CYCLE[ep.ep % BG_CYCLE.length]}')"></div>
     </section>
 
     <section class="cut cut--text">

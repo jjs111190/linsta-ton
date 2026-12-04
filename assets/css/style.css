@@ -451,15 +451,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 .cut{
   position:relative;
-  min-height:min(86svh,720px);
-  padding:82px 24px 52px;
+  min-height:min(74svh,660px);
+  padding:78px 24px 48px;
   display:flex;flex-direction:column;justify-content:flex-end;
   overflow:hidden;
   border-bottom:1px solid rgba(241,233,216,.05);
 }
 
 /* 표지 컷 */
-.cut--cover{justify-content:space-between;min-height:92svh}
+.cut--cover{justify-content:space-between;min-height:88svh}
 .cut__bg{
   position:absolute;inset:0;
   background-size:cover;background-position:50% 28%;
@@ -505,6 +505,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* 인용 컷 */
 .cut--quote{
+  min-height:min(62svh,560px);
   align-items:center;justify-content:center;text-align:center;
   background:
     radial-gradient(120% 80% at 50% 0%,rgba(38,48,31,.8),transparent 62%),
@@ -522,9 +523,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   width:34px;height:2px;background:var(--blood);
   margin:26px auto 0;
 }
+.cut--quote .cut__eyebrow{justify-content:center;margin-bottom:28px}
 
 /* 서술 컷 */
 .cut--text{
+  min-height:auto;padding:104px 24px 104px;
   justify-content:center;
   background:linear-gradient(170deg,#0c0f0a,#0a0c08 60%,#0d110c);
 }
@@ -538,8 +541,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 .cut__text em{color:#f1e9d8;font-style:normal;font-weight:600}
 
+/* 일러스트 밴드 컷 */
+.cut--band{min-height:min(60svh,540px);padding:0}
+.cut--band .cut__bg{filter:brightness(.78) saturate(.92);background-position:50% 22%}
+.cut--band::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,#0a0c08 0%,rgba(10,12,8,.06) 22%,rgba(10,12,8,.1) 76%,#0a0c08 100%);
+}
+
 /* 안내 컷 */
 .cut--notice{
+  min-height:min(66svh,600px);
   justify-content:center;text-align:center;
   background:
     radial-gradient(100% 70% at 50% 100%,rgba(38,48,31,.55),transparent 70%),
@@ -608,8 +620,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* ------------------------------ 리빌 ---------------------------------- */
 
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
-.reveal.is-in{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
+.js .reveal.is-in{opacity:1;transform:none}
+@media print{.reveal{opacity:1!important;transform:none!important}}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
