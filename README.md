@@ -46,14 +46,14 @@ episodes/epN/           회차별 컷 이미지 (001.jpg, 002.jpg …)
   "statusLabel": "연재 예정",
   "releaseNote": "연재 예정",
   "schedule": "매일 오후 2시",
-  "totalEpisodes": 8,
+  "totalEpisodes": 20,
   "author": "linsta_toon",
   "cover": "assets/img/poster-new-series.jpg",
   "banner": "assets/img/cover-new-series.jpg",
   "tagline": "한 줄 캐치프레이즈",
   "logline": "카드에 보이는 한 줄 소개",
   "summary": ["시놉시스 문단 1", "시놉시스 문단 2"],
-  "stats": [{ "label": "Episodes", "value": "8부작" }],
+  "stats": [{ "label": "Episodes", "value": "20부작" }],
   "characters": []
 }
 ```
@@ -65,17 +65,17 @@ episodes/epN/           회차별 컷 이미지 (001.jpg, 002.jpg …)
 
 ## 새 회차 올리기 (매일 1회)
 
-1. 컷 이미지를 `episodes/ep9/001.jpg`, `002.jpg` … 순서대로 넣습니다. (폭 800~1080px 권장)
+1. 컷 이미지를 `episodes/ep21/001.jpg`, `002.jpg` … 순서대로 넣습니다. (폭 800~1080px 권장)
 2. `data/episodes.json`의 `series["작품 id"].episodes` 배열 끝에 항목을 추가합니다.
 
 ```json
 {
-  "ep": 9,
+  "ep": 21,
   "title": "회차 제목",
-  "release": "2026-12-13T14:00:00+09:00",
+  "release": "2026-12-24T14:00:00+09:00",
   "quote": "대표 대사 한 줄",
   "summary": "두세 문장 줄거리",
-  "images": ["episodes/ep9/001.jpg", "episodes/ep9/002.jpg"]
+  "images": ["episodes/ep21/001.jpg", "episodes/ep21/002.jpg"]
 }
 ```
 
