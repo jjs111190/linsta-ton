@@ -1,7 +1,7 @@
 # LINSTA TOON — @linsta_toon 웹툰 플랫폼
 
 `@linsta_toon`의 웹툰을 장르별로 둘러보고 읽는 정적 사이트입니다.
-컨셉 컬러는 「마지막 체온」의 **딥 다크 차콜(`#0B0D11`·`#14171F`) + 딥 크림슨 레드(`#D92B2B`·`#E03131`) + 웜 아이보리(`#F5F2EE`)** 입니다.
+컨셉 컬러는 **가을 웜톤(Autumn Warm)** — 딥 에스프레소 브라운(`#16120F`·`#1F1915`·`#2A221C`) + 테라코타/번트 시에나(`#C85A32`·`#D96B40`) + 웜 카멜·골든 샌드(`#D6B28A`·`#B88B5E`) + 웜 크림 아이보리(`#F5EDE2`) 입니다.
 빌드 도구 없이 HTML/CSS/JS만으로 동작하고, GitHub Pages에 그대로 올라갑니다.
 
 - 사이트: https://jjs111190.github.io/linsta-ton/
@@ -18,8 +18,8 @@ viewer.html             세로 스크롤 뷰어
                         ?ep=1                     (기존 공유 링크 · 대표 작품 1화)
 data/catalog.json       장르 목록 + 작품 정보(표지·장르·상태·시놉시스·등장인물)
 data/episodes.json      작품별 회차(제목/공개시각/대사/줄거리/이미지 경로)
-assets/css/platform.css 홈·작품 상세 디자인 (다크 차콜 · 크림슨)
-assets/css/style.css    뷰어 디자인 (다크 차콜 · 크림슨)
+assets/css/platform.css 홈·작품 상세 디자인 (에스프레소 · 테라코타)
+assets/css/style.css    뷰어 디자인 (에스프레소 · 테라코타)
 assets/css/protect.css  불펌·복사 방지 공통 레이어 (선택/드래그/인쇄 차단 · 워터마크)
 assets/js/app.js        데이터 로드 · 공개 시각 계산 · 공통 유틸
 assets/js/home.js       홈 (장르 필터 · 검색 · 그리드)
