@@ -1,6 +1,7 @@
 # LINSTA TOON — @linsta_toon 웹툰 플랫폼
 
-`@linsta_toon`의 웹툰을 네이버 웹툰처럼 장르별로 둘러보고 읽는 정적 사이트입니다.
+`@linsta_toon`의 웹툰을 장르별로 둘러보고 읽는 정적 사이트입니다.
+컨셉 컬러는 「마지막 체온」의 **딥 다크 차콜(`#0B0D11`·`#14171F`) + 딥 크림슨 레드(`#D92B2B`·`#E03131`) + 웜 아이보리(`#F5F2EE`)** 입니다.
 빌드 도구 없이 HTML/CSS/JS만으로 동작하고, GitHub Pages에 그대로 올라갑니다.
 
 - 사이트: https://jjs111190.github.io/linsta-ton/
@@ -17,12 +18,14 @@ viewer.html             세로 스크롤 뷰어
                         ?ep=1                     (기존 공유 링크 · 대표 작품 1화)
 data/catalog.json       장르 목록 + 작품 정보(표지·장르·상태·시놉시스·등장인물)
 data/episodes.json      작품별 회차(제목/공개시각/대사/줄거리/이미지 경로)
-assets/css/platform.css 홈·작품 상세 디자인 (라이트)
-assets/css/style.css    뷰어 디자인 (다크)
+assets/css/platform.css 홈·작품 상세 디자인 (다크 차콜 · 크림슨)
+assets/css/style.css    뷰어 디자인 (다크 차콜 · 크림슨)
+assets/css/protect.css  불펌·복사 방지 공통 레이어 (선택/드래그/인쇄 차단 · 워터마크)
 assets/js/app.js        데이터 로드 · 공개 시각 계산 · 공통 유틸
 assets/js/home.js       홈 (장르 필터 · 검색 · 그리드)
 assets/js/series.js     작품 상세
 assets/js/viewer.js     뷰어
+assets/js/protect.js    불펌·복사 방지 (우클릭·복사·단축키·캡처 시도 차단)
 assets/img/             표지 · 배너 · 캐릭터 · OG 이미지
 episodes/epN/           회차별 컷 이미지 (001.jpg, 002.jpg …)
 ```
@@ -93,3 +96,4 @@ JSON을 fetch 하므로 `file://` 로 열면 동작하지 않습니다.
 - 공개 판정은 브라우저에서 `release` 시각(KST)을 비교해 이루어집니다. 별도 서버가 없습니다.
 - 작품 상세·뷰어의 이어보기는 브라우저 `localStorage`에 작품별로 기록됩니다.
 - 표지·캐릭터 일러스트는 `assets/img/` 에 있으며 OG 공유 이미지는 `assets/img/og.jpg` 입니다.
+- 불펌 방지: 텍스트 선택·이미지 드래그·우클릭 저장·길게 눌러 저장·복사·인쇄(백지화)·주요 단축키(F12, Ctrl/Cmd+C·S·U·P, Ctrl+Shift+I/J/C)를 막고, 뷰어 컷에는 은은한 `@linsta_toon` 워터마크 오버레이를 둡니다. 창을 벗어나거나 캡처 키를 누르면 뷰어가 잠깐 가려집니다. 정적 사이트라 브라우저 밖(화면 녹화·기기 캡처)까지 막을 수는 없습니다.

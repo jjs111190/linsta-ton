@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="마지막 체온">
-  <rect width="64" height="64" rx="14" fill="#12160f"/>
-  <circle cx="32" cy="30" r="13.5" fill="none" stroke="#f1e9d8" stroke-width="2.4" opacity=".85"/>
-  <circle cx="32" cy="30" r="4.4" fill="#b23a2f"/>
-  <path d="M15 50c7 4 27 4 34 0" fill="none" stroke="#f1e9d8" stroke-width="2" stroke-linecap="round" opacity=".3"/>
+  <rect width="64" height="64" rx="14" fill="#0b0d11"/>
+  <circle cx="32" cy="30" r="13.5" fill="none" stroke="#f5f2ee" stroke-width="2.4" opacity=".85"/>
+  <circle cx="32" cy="30" r="4.4" fill="#d92b2b"/>
+  <path d="M15 50c7 4 27 4 34 0" fill="none" stroke="#f5f2ee" stroke-width="2" stroke-linecap="round" opacity=".3"/>
 </svg>

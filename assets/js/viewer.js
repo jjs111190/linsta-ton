@@ -73,9 +73,13 @@ const BG_CYCLE = ['assets/img/cover.jpg', 'assets/img/seojin.jpg', 'assets/img/h
   if (st.released && st.hasImages){
     /* 실제 컷 이미지: 위에서 아래로 끊김 없이 */
     cuts.classList.add('is-strip');
+    /* 각 컷을 보호 오버레이(워터마크)로 감싼다 — 우클릭·길게 눌러 저장 차단 */
     cuts.innerHTML = `<div class="strip">${
-      st.images.map((src, i) => `<img src="${esc(src)}" alt="${esc(series.title)} ${ep.ep}화 ${i + 1}번째 컷"${i < 2 ? '' : ' loading="lazy"'} decoding="async">`).join('')
-    }</div>`;
+      st.images.map((src, i) => `<figure class="cutwrap">
+        <img src="${esc(src)}" alt="${esc(series.title)} ${ep.ep}화 ${i + 1}번째 컷" draggable="false"${i < 2 ? '' : ' loading="lazy"'} decoding="async">
+        <span class="cutwrap__veil" aria-hidden="true"></span>
+      </figure>`).join('')
+    }</div>`
     setLastRead(series.id, ep.ep);
   } else {
     cuts.innerHTML = teaserHTML(series, ep, st, seriesUrl);
@@ -85,6 +89,7 @@ const BG_CYCLE = ['assets/img/cover.jpg', 'assets/img/seojin.jpg', 'assets/img/h
   startPreviewCountdown(ep, st);
   initProgressBar();
   initKeyboard(prev, next, series.id);
+  initCopyGuard();
   window.scrollTo(0, 0);
 })();
 
@@ -274,6 +279,20 @@ function initProgressBar(){
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
+}
+
+/* ── 컷 보호 (불펌 방지 보조) ─────────────────────────────── */
+
+function initCopyGuard(){
+  // 동적으로 그려진 컷에도 드래그 금지 속성을 한 번 더 고정
+  document.querySelectorAll('.strip img').forEach((img) => {
+    img.setAttribute('draggable', 'false');
+    img.addEventListener('dragstart', (e) => e.preventDefault());
+  });
+  // 길게 누르기(모바일)로 컨텍스트 메뉴가 열리는 경로 차단
+  document.querySelectorAll('.strip img, .cutwrap__veil').forEach((el) => {
+    el.addEventListener('contextmenu', (e) => e.preventDefault());
+  });
 }
 
 /* ── 키보드 ──────────────────────────────────────────────── */
