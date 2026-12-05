@@ -55,27 +55,18 @@ img{
   touch-action:pan-y;
   cursor:default;
 }
-.cutwrap__veil::before,
 .cutwrap__veil::after{
+  content:"ⓒ @linsta_toon";
   position:absolute;
+  right:10px;bottom:8px;
   font-family:ui-monospace,SFMono-Regular,Menlo,"Roboto Mono",monospace;
   font-weight:600;
-  letter-spacing:.16em;
-  color:rgba(245,242,238,.26);
+  font-size:8.5px;
+  letter-spacing:.12em;
+  color:rgba(245,242,238,.22);
   text-shadow:0 1px 3px rgba(0,0,0,.45);
   white-space:nowrap;
   pointer-events:none;
-}
-.cutwrap__veil::before{
-  content:"LINSTA TOON";
-  left:12px;top:10px;
-  font-size:8.5px;
-}
-.cutwrap__veil::after{
-  content:"ⓒ @linsta_toon";
-  right:12px;bottom:10px;
-  font-size:8.5px;
-  letter-spacing:.12em;
 }
 
 /* ── 캡처·창 전환 시 잠깐 가리는 보호막 ───────────────────────── */
