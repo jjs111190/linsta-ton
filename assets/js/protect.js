@@ -90,11 +90,11 @@
     });
     doc.addEventListener('visibilitychange', function () {
       if (doc.visibilityState === 'hidden') showGuard(0);
-      else if (doc.hasFocus()) hideGuard();
+      else hideGuard();
     });
-    window.addEventListener('pageshow', function () {
-      if (doc.hasFocus() && doc.visibilityState === 'visible') hideGuard();
-    });
+    window.addEventListener('pageshow', hideGuard);
+    // 보호막이 남아 조작을 막는 일이 없도록, 화면을 다시 누르면 바로 걷는다
+    doc.addEventListener('pointerdown', hideGuard, { capture: true, passive: true });
   }
 
   /* ── 4. 우클릭 · 복사 · 드래그 · 선택 차단 ──────────────────── */
