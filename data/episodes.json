@@ -63,10 +63,21 @@
         {
           "ep": 4,
           "title": "옥상의 빗소리",
-          "release": "2026-12-07T14:00:00+09:00",
+          "release": "2026-12-07T14:26:00+09:00",
           "quote": "내일 아침 헬기 소리가 안 들려도, 넌 내가 데리고 나갈게.",
           "summary": "간신히 옥상 철문을 잠그고 나온 두 사람. 물탱크 뒤에서 내리는 비를 맞으며 짧은 휴식을 나눈다. 서진이 하연의 젖은 머리를 닦아 주며 처음으로 내일을 말한다.",
-          "images": []
+          "images": [
+            "episodes/ep4/001.jpg",
+            "episodes/ep4/002.jpg",
+            "episodes/ep4/003.jpg",
+            "episodes/ep4/004.jpg",
+            "episodes/ep4/005.jpg",
+            "episodes/ep4/006.jpg",
+            "episodes/ep4/007.jpg",
+            "episodes/ep4/008.jpg",
+            "episodes/ep4/009.jpg",
+            "episodes/ep4/010.jpg"
+          ]
         },
         {
           "ep": 5,
