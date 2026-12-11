@@ -120,10 +120,21 @@
         {
           "ep": 7,
           "title": "구름다리의 도박",
-          "release": "2026-12-11T14:00:00+09:00",
-          "quote": "손 놓지 마. 이 손 놓으면 끝이야.",
-          "summary": "옥상에서 옆 상가 건물로 이어지는 좁은 철제 구름다리. 녹슨 난간이 부서지며 하연이 발을 헛디디는 찰나, 서진이 간신히 손목을 잡아 끌어올린다.",
-          "images": []
+          "release": "2026-12-11T14:27:00+09:00",
+          "quote": "잡았어. 버텨!",
+          "summary": "안개 낀 옥상을 잇는 좁고 녹슨 철제 구름다리. 발판이 삐걱이며 난간이 부러진 순간 하연의 몸이 허공으로 기운다. 서진이 간신히 손목을 낚아채 끌어올린다.",
+          "images": [
+            "episodes/ep7/001.jpg",
+            "episodes/ep7/002.jpg",
+            "episodes/ep7/003.jpg",
+            "episodes/ep7/004.jpg",
+            "episodes/ep7/005.jpg",
+            "episodes/ep7/006.jpg",
+            "episodes/ep7/007.jpg",
+            "episodes/ep7/008.jpg",
+            "episodes/ep7/009.jpg",
+            "episodes/ep7/010.jpg"
+          ]
         },
         {
           "ep": 8,
