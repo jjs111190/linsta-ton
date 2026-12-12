@@ -139,10 +139,21 @@
         {
           "ep": 8,
           "title": "약국 앞의 발자국",
-          "release": "2026-12-12T14:00:00+09:00",
-          "quote": "아직 마르지 않았어. 누군가 먼저 들어왔어.",
-          "summary": "물과 구급약이 바닥난 상태. 인근 폐쇄된 약국 셔터 안쪽에서 아직 마르지 않은 발자국을 발견한다. 누군가 이 안에 먼저 들어와 있었다.",
-          "images": []
+          "release": "2026-12-12T14:15:00+09:00",
+          "quote": "아직 젖어 있어. 누군가 먼저 들어왔어.",
+          "summary": "물과 구급약이 바닥난 아침. 길 건너 폐쇄된 약국의 셔터가 반쯤 열려 있고, 안쪽 바닥에는 아직 마르지 않은 발자국이 어둠으로 이어져 있다. 누군가 먼저 들어와 있었다.",
+          "images": [
+            "episodes/ep8/001.jpg",
+            "episodes/ep8/002.jpg",
+            "episodes/ep8/003.jpg",
+            "episodes/ep8/004.jpg",
+            "episodes/ep8/005.jpg",
+            "episodes/ep8/006.jpg",
+            "episodes/ep8/007.jpg",
+            "episodes/ep8/008.jpg",
+            "episodes/ep8/009.jpg",
+            "episodes/ep8/010.jpg"
+          ]
         },
         {
           "ep": 9,
