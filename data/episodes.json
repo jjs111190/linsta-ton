@@ -158,10 +158,21 @@
         {
           "ep": 9,
           "title": "낯선 생존자",
-          "release": "2026-12-13T14:00:00+09:00",
-          "quote": "아이가 열이 있어. 해열제부터 줄게.",
-          "summary": "약국 안에서 마주친 중년 남성과 어린 딸. 경계하던 서진은 아이의 열을 보고 해열제를 건네주지만, 남자의 눈빛 어딘가 불안한 구석이 스친다.",
-          "images": []
+          "release": "2026-12-13T14:19:00+09:00",
+          "quote": "저 사람… 자꾸, 셔터를 봐.",
+          "summary": "셔터가 반쯤 내린 약국 안, 손전등을 든 중년 남자와 어린 딸을 마주한다. 서진이 물린 자국을 확인하고 열이 오른 아이에게 해열제를 건네는 사이, 남자의 시선만 계속 닫힌 셔터로 향한다.",
+          "images": [
+            "episodes/ep9/001.jpg",
+            "episodes/ep9/002.jpg",
+            "episodes/ep9/003.jpg",
+            "episodes/ep9/004.jpg",
+            "episodes/ep9/005.jpg",
+            "episodes/ep9/006.jpg",
+            "episodes/ep9/007.jpg",
+            "episodes/ep9/008.jpg",
+            "episodes/ep9/009.jpg",
+            "episodes/ep9/010.jpg"
+          ]
         },
         {
           "ep": 10,
