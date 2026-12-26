@@ -69,6 +69,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   color:#FFF7EE;box-shadow:0 4px 12px rgba(200,90,50,.32);
 }
 .pill--soon{background:rgba(22,18,15,.68);color:rgba(245,237,226,.86);border:1px solid rgba(245,237,226,.18);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.pill--done{background:linear-gradient(135deg,var(--rose),var(--sand));color:#16120F;box-shadow:0 4px 12px rgba(214,178,138,.30)}
 
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;

@@ -4,7 +4,7 @@
     "tagline": "매일 오후 2시, 새로운 이야기가 도착합니다.",
     "author": "linsta_toon",
     "instagram": "https://www.instagram.com/linsta_toon/",
-    "updated": "2026-12-05"
+    "updated": "2026-12-26"
   },
   "genres": [
     {
@@ -42,9 +42,9 @@
         "romance"
       ],
       "genreLabel": "스릴러 · 로맨스",
-      "status": "ongoing",
-      "statusLabel": "연재중",
-      "releaseNote": "2화 공개",
+      "status": "completed",
+      "statusLabel": "완결",
+      "releaseNote": "전편 공개",
       "schedule": "매일 오후 2시",
       "scheduleTime": "14:00",
       "totalEpisodes": 20,
@@ -90,7 +90,7 @@
           "quote": "“당신 없으면 나도 못 나가.”"
         }
       ],
-      "updated": "2026-12-05",
+      "updated": "2026-12-26",
       "featured": true
     }
   ]

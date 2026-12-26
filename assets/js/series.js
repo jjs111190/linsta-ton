@@ -77,6 +77,7 @@ function render(series, episodes){
   const target = known ? lastRead : firstEp;
   const viewerUrl = (ep) => `viewer.html?series=${encodeURIComponent(series.id)}&ep=${ep}`;
 
+  const isDone = series.status === 'completed';
   const releaseNote = timing.latest ? `${timing.latest.ep}화 공개` : (series.releaseNote || '연재 예정');
   const scheduleLine = `${series.schedule || ''}${series.scheduleTime ? ` (${series.scheduleTime} KST)` : ''}`.trim();
 
@@ -85,7 +86,9 @@ function render(series, episodes){
 
   const statusPill = series.status === 'ongoing'
     ? '<span class="pill pill--live">연재중</span>'
-    : '<span class="pill pill--soon">연재 예정</span>';
+    : isDone
+      ? '<span class="pill pill--done">완결</span>'
+      : '<span class="pill pill--soon">연재 예정</span>';
 
   const synopsis = Array.isArray(series.summary) ? series.summary : [series.summary].filter(Boolean);
   const stats = Array.isArray(series.stats) ? series.stats : [];

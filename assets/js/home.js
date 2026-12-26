@@ -122,7 +122,16 @@ function renderFeature(){
   const tagline = $('#feature-tagline');
   if (tagline) tagline.textContent = `“${series.tagline || ''}”`;
 
-  const releaseNote = timing.latest ? `${timing.latest.ep}화 공개` : (series.releaseNote || '연재 예정');
+  const status = series.status || 'ongoing';
+  const isDone = status === 'completed';
+  const pill = document.querySelector('.feature__eyebrow .pill');
+  if (pill){
+    pill.className = `pill ${isDone ? 'pill--done' : status === 'ongoing' ? 'pill--live' : 'pill--soon'}`;
+    pill.textContent = series.statusLabel || (isDone ? '완결' : status === 'ongoing' ? '연재중' : '연재 예정');
+  }
+  const releaseNote = timing.latest
+    ? (isDone ? `${timing.latest.ep}화 완결` : `${timing.latest.ep}화 공개`)
+    : (series.releaseNote || '연재 예정');
   const meta = $('#feature-meta');
   if (meta) meta.textContent = `${releaseNote} · ${series.schedule || ''} ${series.totalEpisodes ? `· ${series.totalEpisodes}부작` : ''}`.replace(/\s+/g, ' ').trim();
 
@@ -230,11 +239,15 @@ function render(){
 function cardHTML(s){
   const eps = episodesFor(episodesMap, s.id);
   const timing = timingOf(eps);
-  const soon = s.status !== 'ongoing';
-  const badgeClass = soon ? 'pill--soon' : 'pill--live';
-  const note = soon
-    ? (s.releaseNote || '연재 예정')
-    : (timing.latest ? `${timing.latest.ep}화 공개` : '연재 준비 중');
+  const status = s.status || 'ongoing';
+  const isDone = status === 'completed';
+  const soon = !isDone && status !== 'ongoing';
+  const badgeClass = isDone ? 'pill--done' : (soon ? 'pill--soon' : 'pill--live');
+  const note = isDone
+    ? (s.releaseNote || '완결')
+    : soon
+      ? (s.releaseNote || '연재 예정')
+      : (timing.latest ? `${timing.latest.ep}화 공개` : '연재 준비 중');
   const meta = `${note}${s.schedule ? ` · ${s.schedule}` : ''}`;
 
   return `
