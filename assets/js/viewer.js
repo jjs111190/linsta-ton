@@ -17,6 +17,17 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
 const BG_CYCLE = ['assets/img/cover.jpg', 'assets/img/seojin.jpg', 'assets/img/hayeon.jpg'];
 
+/** 작품별 예고 배경 — 작품 배너·표지·등장인물 이미지를 돌려 쓴다. */
+function bgCycleFor(series){
+  const list = [];
+  if (series && series.banner) list.push(series.banner);
+  if (series && series.cover && !list.includes(series.cover)) list.push(series.cover);
+  for (const c of (series && series.characters) || []){
+    if (c.image && !list.includes(c.image)) list.push(c.image);
+  }
+  return list.length ? list : BG_CYCLE;
+}
+
 (async function boot(){
   let catalog, episodesMap;
   try {
@@ -131,7 +142,8 @@ function renderComingSoon(series, seriesUrl){
 /* ── 예고 컷 ─────────────────────────────────────────────── */
 
 function teaserHTML(series, ep, st, seriesUrl){
-  const bg = BG_CYCLE[(ep.ep - 1) % BG_CYCLE.length];
+  const BG = bgCycleFor(series);
+  const bg = BG[(ep.ep - 1) % BG.length];
   const when = `${fmtDate(ep.release)} ${fmtTime(ep.release)}`;
   const title = esc(series.title || 'LINSTA TOON');
   const schedule = esc(series.schedule || '매일 오후 2시');
@@ -173,7 +185,7 @@ function teaserHTML(series, ep, st, seriesUrl){
     </section>
 
     <section class="cut cut--band" aria-hidden="true">
-      <div class="cut__bg" style="background-image:url('${BG_CYCLE[ep.ep % BG_CYCLE.length]}')"></div>
+      <div class="cut__bg" style="background-image:url('${BG[ep.ep % BG.length]}')"></div>
     </section>
 
     <section class="cut cut--text">

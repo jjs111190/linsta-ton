@@ -4,7 +4,7 @@
     "tagline": "매일 오후 2시, 새로운 이야기가 도착합니다.",
     "author": "linsta_toon",
     "instagram": "https://www.instagram.com/linsta_toon/",
-    "updated": "2026-12-26"
+    "updated": "2026-12-27"
   },
   "genres": [
     {
@@ -33,6 +33,65 @@
     }
   ],
   "series": [
+    {
+      "id": "unread-message",
+      "title": "읽지 않은 메시지",
+      "titleEn": "UNREAD MESSAGE",
+      "genres": [
+        "romance"
+      ],
+      "genreLabel": "로맨스 · 이별물",
+      "status": "ongoing",
+      "statusLabel": "연재중",
+      "releaseNote": "1화 공개",
+      "schedule": "매일 오후 2시",
+      "scheduleTime": "14:00",
+      "totalEpisodes": 20,
+      "author": "linsta_toon",
+      "instagram": "https://www.instagram.com/linsta_toon/",
+      "cover": "assets/img/poster-unread-message.jpg",
+      "banner": "assets/img/poster-unread-message.jpg",
+      "ogImage": "assets/img/poster-unread-message.jpg",
+      "tagline": "읽지 않으면, 끝나지 않으니까.",
+      "logline": "3년을 만난 두 사람이 고함 한 번 없이 헤어졌다. 이별 3일째 밤, 마지막 메시지 옆의 숫자 '1'을 지우지 못한다.",
+      "summary": [
+        "3년을 만난 두 사람이 끝내 고함 한 번 없이 헤어졌다. 이별 3일째 밤, 잠금화면에 뜬 도현의 마지막 메시지 — “미안, 나 오늘 짐 빼.” 민서는 그 옆의 숫자 '1'을 지우지 못한 채 화면을 덮는다.",
+        "빈 현관의 온도, 같은 2호선의 다른 칸, 지워지지 않는 플레이리스트. 겨울을 건너는 동안 두 사람은 서로의 빈자리를 조금씩 배워 간다. 우산 하나, 컵홀더에 남은 메모, 서랍 속 영화표처럼 — 작고 오래된 것들이 다시 말을 걸어온다.",
+        "마지막 메시지를 열지 못한 20일. 그 숫자 '1'이 사라지는 날, 두 사람은 다시 첫 문장을 쓰기로 한다."
+      ],
+      "stats": [
+        {
+          "label": "Episodes",
+          "value": "20부작"
+        },
+        {
+          "label": "Schedule",
+          "value": "매일 오후 2시"
+        },
+        {
+          "label": "Format",
+          "value": "세로 스크롤 웹툰"
+        }
+      ],
+      "characters": [
+        {
+          "name": "서민서",
+          "role": "편집 디자이너 · 27",
+          "image": "assets/img/minseo.jpg",
+          "desc": "어두운 밤색 어깨 기장 중단발에 베이지 울 코트, 차콜 목도리. 감정을 삼키고 시선을 살짝 피하는 표정이 많다. 3년을 만난 사람과의 이별 후, 마지막 메시지 하나를 열지 못한 채 겨울을 보낸다.",
+          "quote": "“읽지 않으면, 끝나지 않으니까.”"
+        },
+        {
+          "name": "강도현",
+          "role": "인테리어 실장 · 28",
+          "image": "assets/img/dohyun.jpg",
+          "desc": "짧은 흑발에 네이비 롱코트, 그레이 터틀넥. 손에 따뜻한 캔커피나 종이컵을 쥐고 있을 때가 많다. 그 '1'이 사라지길 기다리며 같은 동네를 맴돈다.",
+          "quote": "“다시 봐. 집 앞이야.”"
+        }
+      ],
+      "updated": "2026-12-27",
+      "featured": true
+    },
     {
       "id": "last-warmth",
       "title": "마지막 체온",
@@ -91,7 +150,7 @@
         }
       ],
       "updated": "2026-12-26",
-      "featured": true
+      "featured": false
     }
   ]
 }
