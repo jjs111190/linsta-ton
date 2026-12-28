@@ -410,9 +410,21 @@
         {
           "ep": 2,
           "title": "빈 현관의 온도",
-          "release": "2026-12-28T14:00:00+09:00",
-          "quote": "…하나만, 남았네.",
-          "summary": "칫솔 하나와 머그컵 하나가 비어 있는 아침. 민서는 습관처럼 컵 두 개를 꺼냈다가 도로 넣는다."
+          "release": "2026-12-28T14:27:40+09:00",
+          "quote": "…한 사람이 빠졌는데.",
+          "summary": "이른 아침, 칫솔 하나와 머그컵 하나가 남은 집. 민서는 습관처럼 머그컵 두 개를 꺼냈다가, 한 개를 도로 넣는다.",
+          "images": [
+            "episodes/unread-message/ep2/001.jpg",
+            "episodes/unread-message/ep2/002.jpg",
+            "episodes/unread-message/ep2/003.jpg",
+            "episodes/unread-message/ep2/004.jpg",
+            "episodes/unread-message/ep2/005.jpg",
+            "episodes/unread-message/ep2/006.jpg",
+            "episodes/unread-message/ep2/007.jpg",
+            "episodes/unread-message/ep2/008.jpg",
+            "episodes/unread-message/ep2/009.jpg",
+            "episodes/unread-message/ep2/010.jpg"
+          ]
         },
         {
           "ep": 3,
