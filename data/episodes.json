@@ -429,9 +429,21 @@
         {
           "ep": 3,
           "title": "같은 2호선, 다른 칸",
-          "release": "2026-12-29T14:00:00+09:00",
-          "quote": "…다른 칸으로 가야지.",
-          "summary": "출근길 지하철 유리창 너머로 도현의 뒷모습을 본다. 민서는 다음 칸으로 조용히 걸어 옮긴다."
+          "release": "2026-12-29T14:23:00+09:00",
+          "quote": "…같은 기차인데, 다른 칸.",
+          "summary": "출근길 2호선, 유리창 너머로 익숙한 네이비 코트의 뒷모습이 보인다. “3년을, 같은 역에서 내렸는데.” 고개를 돌리려는 도현을 피해, 민서는 조용히 다음 칸으로 걸음을 옮긴다.",
+          "images": [
+            "episodes/unread-message/ep3/001.jpg",
+            "episodes/unread-message/ep3/002.jpg",
+            "episodes/unread-message/ep3/003.jpg",
+            "episodes/unread-message/ep3/004.jpg",
+            "episodes/unread-message/ep3/005.jpg",
+            "episodes/unread-message/ep3/006.jpg",
+            "episodes/unread-message/ep3/007.jpg",
+            "episodes/unread-message/ep3/008.jpg",
+            "episodes/unread-message/ep3/009.jpg",
+            "episodes/unread-message/ep3/010.jpg"
+          ]
         },
         {
           "ep": 4,
