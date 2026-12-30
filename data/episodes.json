@@ -448,9 +448,21 @@
         {
           "ep": 4,
           "title": "지우지 못한 플레이리스트",
-          "release": "2026-12-30T14:00:00+09:00",
-          "quote": "첫 곡부터, 또 네가 저장한 노래야.",
-          "summary": "퇴근길 카페에서 함께 듣던 노래가 흘러나와 이어폰을 꽂는데, 첫 곡이 또 도현이 저장한 곡이다."
+          "release": "2026-12-30T14:20:31+09:00",
+          "quote": "…첫 곡부터, 또, 도현이었어.",
+          "summary": "퇴근길, 자주 오던 카페에서 둘이 함께 듣던 노래가 흘러나온다. 이어폰을 꽂았는데 첫 곡부터 또 도현이 저장한 곡. 삭제 버튼 앞에서 멈춘 민서는, 결국 한 곡만 더 듣기로 한다.",
+          "images": [
+            "episodes/unread-message/ep4/001.jpg",
+            "episodes/unread-message/ep4/002.jpg",
+            "episodes/unread-message/ep4/003.jpg",
+            "episodes/unread-message/ep4/004.jpg",
+            "episodes/unread-message/ep4/005.jpg",
+            "episodes/unread-message/ep4/006.jpg",
+            "episodes/unread-message/ep4/007.jpg",
+            "episodes/unread-message/ep4/008.jpg",
+            "episodes/unread-message/ep4/009.jpg",
+            "episodes/unread-message/ep4/010.jpg"
+          ]
         },
         {
           "ep": 5,
