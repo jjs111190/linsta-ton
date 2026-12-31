@@ -467,9 +467,21 @@
         {
           "ep": 5,
           "title": "우산 없는 저녁",
-          "release": "2026-12-31T14:00:00+09:00",
-          "quote": "…우산, 하나뿐이네.",
-          "summary": "갑작스러운 첫눈 섞인 비. 편의점 처마 아래에서 우산 하나를 들고 선 도현과 정면으로 마주친다."
+          "release": "2026-12-31T14:19:12+09:00",
+          "quote": "…우산, 없었어?",
+          "summary": "갑작스러운 첫눈 섞인 비. 우산 없이 카페를 나선 민서가 편의점 처마 아래로 뛰어드는데, 우산 하나를 든 도현과 정면으로 마주친다.",
+          "images": [
+            "episodes/unread-message/ep5/001.jpg",
+            "episodes/unread-message/ep5/002.jpg",
+            "episodes/unread-message/ep5/003.jpg",
+            "episodes/unread-message/ep5/004.jpg",
+            "episodes/unread-message/ep5/005.jpg",
+            "episodes/unread-message/ep5/006.jpg",
+            "episodes/unread-message/ep5/007.jpg",
+            "episodes/unread-message/ep5/008.jpg",
+            "episodes/unread-message/ep5/009.jpg",
+            "episodes/unread-message/ep5/010.jpg"
+          ]
         },
         {
           "ep": 6,
