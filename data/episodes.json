@@ -505,9 +505,21 @@
         {
           "ep": 7,
           "title": "고장 난 스위치",
-          "release": "2027-01-02T14:00:00+09:00",
+          "release": "2027-01-02T14:12:51+09:00",
           "quote": "…정말, 이제 혼자인 거구나.",
-          "summary": "집 현관등이 깜빡거린다. 전구를 갈다 의자에서 내려온 민서가 그제야 도현의 빈자리를 실감한다."
+          "summary": "현관등이 깜빡거린다. 전구를 갈아 끼우고 의자에서 내려온 민서가, 환해진 빈 현관을 바라보며 그제야 도현의 빈자리를 실감한다.",
+          "images": [
+            "episodes/unread-message/ep7/001.jpg",
+            "episodes/unread-message/ep7/002.jpg",
+            "episodes/unread-message/ep7/003.jpg",
+            "episodes/unread-message/ep7/004.jpg",
+            "episodes/unread-message/ep7/005.jpg",
+            "episodes/unread-message/ep7/006.jpg",
+            "episodes/unread-message/ep7/007.jpg",
+            "episodes/unread-message/ep7/008.jpg",
+            "episodes/unread-message/ep7/009.jpg",
+            "episodes/unread-message/ep7/010.jpg"
+          ]
         },
         {
           "ep": 8,
